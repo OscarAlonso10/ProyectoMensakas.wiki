@@ -3,11 +3,11 @@
 - El equipo ha tenido problemas con el laravel.
 - La estimación de las tareas.
 ##### Que hemos echo bien:
- - Presentar el proyecto.
+ - Presentar el proyecto con el maximo de spects.
 ##### Que queremos mejorar:
 - Distribución de la carga de trabajo.
 - Mejorar Conocimientos Laravel.
-- Mejorar estimación de las tareas de los Sprint
+- Mejorar estimación de las tareas de los Sprint.
 
 ## Oscar
 ##### Que problemas hemos tenido:
